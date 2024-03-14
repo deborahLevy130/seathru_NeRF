@@ -1,6 +1,6 @@
 # SeaThru-NeRF: Neural Radiance Fields In Scattering Media, CVPR 2023
 
-#### [project page](https://sea-thru-nerf.github.io/) | [paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Levy_SeaThru-NeRF_Neural_Radiance_Fields_in_Scattering_Media_CVPR_2023_paper.pdf)
+#### [project page](https://sea-thru-nerf.github.io/) | [paper](https://openaccess.thecvf.com/content/CVPR2023/papers/Levy_SeaThru-NeRF_Neural_Radiance_Fields_in_Scattering_Media_CVPR_2023_paper.pdf) | [Nerfstudio](https://docs.nerf.studio/nerfology/methods/seathru_nerf.html)
 
 > SeaThru-NeRF: Neural Radiance Fields In Scattering Media
 > [Deborah Levy](mailto:dlrun14@gmail.com) | Amit Peleg | [Naama Pearl](https://naamapearl.github.io/) | Dan Rosenbaum | [Derya Akkaynak](https://www.deryaakkaynak.com/) | [Tali Treibitz](https://www.viseaon.haifa.ac.il/) | [Simon Korman](https://www.cs.haifa.ac.il/~skorman/)
